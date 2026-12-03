@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Přehled algoritmů, jejich vlastností a značek vývojových diagramů. Procvičte si znalosti krátkým testem.">
+    <meta name="theme-color" content="#f5f7f2">
+    <title>Algoritmy — od nápadu k programu</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#obsah">Přejít na obsah</a>
+    <header class="site-header">
+      <a class="brand" href="#uvod" aria-label="Algoritmy — úvod">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Algoritmy<span class="brand-dot">.</span></span>
+      </a>
+      <nav aria-label="Hlavní navigace">
+        <a href="#zaklady">Základy</a>
+        <a href="#diagramy">Vývojové diagramy</a>
+        <a href="#test">Test</a>
+      </nav>
+    </header>
+
+    <main id="obsah">
+      <section class="hero" id="uvod" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">01 /</span> Základy programování</p>
+          <h1 id="hero-title">Nejdřív postup.<br><span>Potom program.</span></h1>
+          <p class="hero-lead">Každý program začíná jasným plánem. Poznejte, co dělá algoritmus správným, jak ho zapsat a jak své znalosti rychle otestovat.</p>
+          <a class="button button-dark" href="#zaklady">Pustit se do toho <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-visual" aria-label="Ukázka jednoduchého algoritmu">
+          <div class="code-window">
+            <div class="window-top"><span></span><span></span><span></span><p>součet.alg</p></div>
+            <div class="code-line"><span class="line-number">01</span><span class="syntax-purple">ZAČÁTEK</span></div>
+            <div class="code-line"><span class="line-number">02</span><span class="syntax-blue">Čti:</span> A, B</div>
+            <div class="code-line"><span class="line-number">03</span><span class="syntax-green">S</span> := A + B</div>
+            <div class="code-line"><span class="line-number">04</span><span class="syntax-blue">Zobraz:</span> S</div>
+            <div class="code-line"><span class="line-number">05</span><span class="syntax-purple">KONEC</span></div>
+            <div class="code-note"><span aria-hidden="true">✳</span> Přesný postup pro každá dvě čísla.</div>
+          </div>
+          <div class="hero-sticker" aria-hidden="true"><span>nápad</span><b>→</b><span>řešení</span></div>
+        </div>
+        <div class="hero-index" aria-hidden="true">ALGORITMY / 001</div>
+      </section>
+
+      <section class="section intro-section" id="zaklady" aria-labelledby="zaklady-title">
+        <div class="section-heading">
+          <p class="eyebrow">01 — Pochopte základ</p>
+          <h2 id="zaklady-title">Co je <span>algoritmus?</span></h2>
+        </div>
+        <div class="intro-grid">
+          <p class="intro-statement">Přesný postup, který krok za krokem vede k vykonání určité činnosti.</p>
+          <div class="intro-detail">
+            <p>Tvorba programu má dvě hlavní fáze: nejprve vymyslíme řešení, potom ho zapíšeme v programovacím jazyce. Počítač nemá vlastní inteligenci — udělá pouze to, co mu přesně přikážeme.</p>
+            <div class="notice"><span aria-hidden="true">↗</span><p><strong>Nejdřív přemýšlet, potom kódovat.</strong> Dobře navržený postup pomáhá předejít chybám i nečekanému chování programu.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section properties-section" aria-labelledby="vlastnosti-title">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">Kontrolní seznam</p>
+            <h2 id="vlastnosti-title">Šest vlastností<br><span>správného algoritmu</span></h2>
+          </div>
+          <p class="section-aside">Každá vlastnost pomáhá zajistit, že výsledek bude správný, srozumitelný a předvídatelný.</p>
+        </div>
+        <div class="property-grid">
+          <article class="property-card">
+            <span class="card-number">01</span><span class="property-icon" aria-hidden="true">↻</span>
+            <h3>Konečnost</h3><p>Má jasný začátek i konec. Po konečném počtu kroků se dokončí.</p>
+          </article>
+          <article class="property-card">
+            <span class="card-number">02</span><span class="property-icon" aria-hidden="true">✓</span>
+            <h3>Věcná správnost</h3><p>Používá správný postup a vzorce, takže vede ke správnému výsledku.</p>
+          </article>
+          <article class="property-card">
+            <span class="card-number">03</span><span class="property-icon" aria-hidden="true">→</span>
+            <h3>Jednoznačnost</h3><p>V každém kroku je jasné, co přesně následuje. Jsou ošetřené všechny větve.</p>
+          </article>
+          <article class="property-card">
+            <span class="card-number">04</span><span class="property-icon" aria-hidden="true">∞</span>
+            <h3>Obecnost</h3><p>Řeší celou skupinu úloh, nejen jeden konkrétní případ.</p> 
+          </article>
+          <article class="property-card">
+            <span class="card-number">05</span><span class="property-icon" aria-hidden="true">⟳</span>
+            <h3>Opakovatelnost</h3><p>Stejné vstupy za stejných podmínek dávají stejný výsledek.</p>
+          </article>
+          <article class="property-card">
+            <span class="card-number">06</span><span class="property-icon" aria-hidden="true">Aa</span>
+            <h3>Srozumitelnost</h3><p>Zápis je přehledný pro autora i další programátory.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section notation-section" aria-labelledby="zapis-title">
+        <div class="section-heading">
+          <p class="eyebrow">Od slov k programu</p>
+          <h2 id="zapis-title">Jak lze algoritmus <span>zapsat?</span></h2>
+        </div>
+        <div class="notation-list">
+          <article class="notation-item"><span class="notation-number">01</span><div><h3>Slovní vyjádření</h3><p>Hodí se pro návody a komunikaci s laiky. Je srozumitelné, ale hůře se hlídá jeho přesnost.</p></div><span class="notation-tag">Přirozený jazyk</span></article>
+          <article class="notation-item"><span class="notation-number">02</span><div><h3>Matematický zápis</h3><p>Stručně popíše vzorce a vztahy. Sám o sobě obvykle neošetří okrajové podmínky.</p></div><span class="notation-tag">Vzorce</span></article>
+          <article class="notation-item"><span class="notation-number">03</span><div><h3>Rozhodovací tabulky</h3><p>Přehledně ukazují, jaké řešení platí pro různé kombinace vstupů.</p></div><span class="notation-tag">Podmínky</span></article>
+          <article class="notation-item"><span class="notation-number">04</span><div><h3>Vývojové diagramy</h3><p>Graficky znázorňují kroky i rozhodování. Člověk jim rozumí, počítač je ale přímo nespustí.</p></div><span class="notation-tag">Grafické schéma</span></article>
+          <article class="notation-item"><span class="notation-number">05</span><div><h3>Počítačový program</h3><p>Algoritmus zapsaný v programovacím jazyce; překladač jej může převést do strojového kódu.</p></div><span class="notation-tag">Programovací jazyk</span></article>
+        </div>
+      </section>
+
+      <section class="section flow-section" id="diagramy" aria-labelledby="diagramy-title">
+        <div class="section-heading">
+          <p class="eyebrow">Čtení diagramu</p>
+          <h2 id="diagramy-title">Značky, které <span>mluví za postup</span></h2>
+          <p class="heading-copy">Vývojovým diagramem obvykle postupujeme shora dolů a zleva doprava. Tvar bloku napoví, co se právě děje.</p>
+        </div>
+        <div class="flow-layout">
+          <div class="flow-example" aria-label="Příklad toku: začátek, vstup, rozhodnutí, výstup a konec">
+            <div class="flow-node terminal">ZAČÁTEK</div>
+            <div class="flow-arrow" aria-hidden="true">↓</div>
+            <div class="flow-node io">Čti: A, B</div>
+            <div class="flow-arrow" aria-hidden="true">↓</div>
+            <div class="flow-node process">S := A + B</div>
+            <div class="flow-arrow" aria-hidden="true">↓</div>
+            <div class="flow-node io">Zobraz: S</div>
+            <div class="flow-arrow" aria-hidden="true">↓</div>
+            <div class="flow-node terminal">KONEC</div>
+          </div>
+          <div class="symbol-list">
+            <article class="symbol-row"><span class="shape shape-terminal" aria-hidden="true"></span><div><h3>Mezní značka <small>ovál</small></h3><p>Označuje začátek nebo konec programu.</p></div></article>
+            <article class="symbol-row"><span class="shape shape-io" aria-hidden="true"></span><div><h3>Vstup / výstup <small>kosodélník</small></h3><p>Načítá nebo zobrazuje data, například „Čti:“ a „Zobraz:“.</p></div></article>
+            <article class="symbol-row"><span class="shape shape-process" aria-hidden="true"></span><div><h3>Zpracování <small>obdélník</small></h3><p>Provede výpočet nebo změní hodnotu, například A := A + B.</p></div></article>
+            <article class="symbol-row"><span class="shape shape-decision" aria-hidden="true"></span><div><h3>Rozhodnutí <small>kosočtverec</small></h3><p>Rozvětví postup podle podmínky na ano a ne.</p></div></article>
+            <article class="symbol-row"><span class="shape shape-prep" aria-hidden="true"></span><div><h3>Příprava <small>šestiúhelník</small></h3><p>Označuje zahájení nebo ukončení cyklu s daným počtem opakování.</p></div></article>
+            <article class="symbol-row"><span class="shape shape-sub" aria-hidden="true"></span><div><h3>Podprogram <small>obdélník s čarami</small></h3><p>Odděluje samostatnou, opakovaně použitelnou část programu.</p></div></article>
+            <article class="symbol-row"><span class="shape shape-connector" aria-hidden="true">1</span><div><h3>Spojka <small>kolečko</small></h3><p>Propojuje přerušené části diagramu. Obě spojky mají stejné číslo.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section safety-section" aria-labelledby="pozor-title">
+        <div class="safety-mark" aria-hidden="true">!</div>
+        <div>
+          <p class="eyebrow">Nezapomeňte na okrajové případy</p>
+          <h2 id="pozor-title">Co když výpočet <span>nemá řešení?</span></h2>
+          <p>Ještě před výpočtem ošetřete podmínky, které by mohly způsobit chybu. Při dělení ověřte, že jmenovatel není nula. Při odmocnině v oboru reálných čísel ověřte, že výraz pod odmocninou není záporný.</p>
+          <div class="formula"><code>X := (A + B) / (C + D)</code><span>Závorky zachovají význam zlomku.</span></div>
+        </div>
+      </section>
+
+      <section class="section quiz-section" id="test" aria-labelledby="test-title">
+        <div class="quiz-top">
+          <div class="section-heading">
+            <p class="eyebrow">Ověřte si znalosti</p>
+            <h2 id="test-title">Krátký test<span>.</span></h2>
+            <p class="heading-copy">Pět otázek. Vyberte vždy jednu odpověď a zjistěte, jak jste na tom.</p>
+          </div>
+          <div class="quiz-badge" aria-hidden="true"><span>5</span><small>otázek</small></div>
+        </div>
+        <form id="quiz-form">
+          <fieldset class="question">
+            <legend><span>01</span> Jak se projeví porušení věcné správnosti?</legend>
+            <label><input type="radio" name="q1" value="a"><span>Program se nespustí kvůli syntaktické chybě.</span></label>
+            <label><input type="radio" name="q1" value="b"><span>Program se vždy zacyklí.</span></label>
+            <label><input type="radio" name="q1" value="c"><span>Program zdánlivě pracuje, ale vrací chybný výsledek.</span></label>
+            <label><input type="radio" name="q1" value="d"><span>Program skončí po prvním vstupu.</span></label>
+          </fieldset>
+          <fieldset class="question">
+            <legend><span>02</span> Který zápis správně vyjadřuje (A + B) / (C + D)?</legend>
+            <label><input type="radio" name="q2" value="a"><span>X := A + B / C + D</span></label>
+            <label><input type="radio" name="q2" value="b"><span>X := (A + B) / (C + D)</span></label>
+            <label><input type="radio" name="q2" value="c"><span>X := A + B / (C + D)</span></label>
+            <label><input type="radio" name="q2" value="d"><span>X := (A + B) / C + D</span></label>
+          </fieldset>
+          <fieldset class="question">
+            <legend><span>03</span> Jaký tvar má blok pro vstup dat?</legend>
+            <label><input type="radio" name="q3" value="a"><span>Obdélník</span></label>
+            <label><input type="radio" name="q3" value="b"><span>Kosočtverec</span></label>
+            <label><input type="radio" name="q3" value="c"><span>Kosodélník</span></label>
+            <label><input type="radio" name="q3" value="d"><span>Ovál</span></label>
+          </fieldset>
+          <fieldset class="question">
+            <legend><span>04</span> Která vlastnost zajišťuje stejný výsledek pro stejné vstupy?</legend>
+            <label><input type="radio" name="q4" value="a"><span>Obecnost</span></label>
+            <label><input type="radio" name="q4" value="b"><span>Srozumitelnost</span></label>
+            <label><input type="radio" name="q4" value="c"><span>Jednoznačnost</span></label>
+            <label><input type="radio" name="q4" value="d"><span>Opakovatelnost</span></label>
+          </fieldset>
+          <fieldset class="question">
+            <legend><span>05</span> Co dělá překladač?</legend>
+            <label><input type="radio" name="q5" value="a"><span>Převádí diagram na slovní popis.</span></label>
+            <label><input type="radio" name="q5" value="b"><span>Převádí program do strojového kódu.</span></label>
+            <label><input type="radio" name="q5" value="c"><span>Automaticky opravuje logické chyby.</span></label>
+            <label><input type="radio" name="q5" value="d"><span>Překládá komentáře do češtiny.</span></label>
+          </fieldset>
+          <div class="quiz-actions">
+            <button class="button button-dark" type="submit">Vyhodnotit test <span aria-hidden="true">→</span></button>
+            <button class="button button-text" type="reset">Začít znovu</button>
+          </div>
+          <p class="quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#uvod"><span class="brand-mark" aria-hidden="true">A</span><span>Algoritmy<span class="brand-dot">.</span></span></a>
+      <p>Jasný postup je začátek každého dobrého programu.</p>
+      <a class="footer-link" href="citace.md">Zdroje a citace <span aria-hidden="true">↗</span></a>
+      <a class="footer-link" href="https://validator.w3.org/nu/" target="_blank" rel="noopener noreferrer">HTML validátor <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>
